@@ -1,0 +1,18 @@
+bin/
+coverage.out
+coverage.html
+.env
+.env.local
+*.log
+.DS_Store
+
+# Local AI agent instructions & configs
+.agents/
+.claude/
+.cursor/
+.windsurf/
+.cursorrules
+.windsurfrules
+AGENTS.md
+CLAUDE.md
+.github/copilot-instructions.md
